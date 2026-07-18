@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { mockListings, conditionLabels } from '@/lib/mock-listings';
 
 export default function Home() {
   return (
@@ -43,17 +44,17 @@ export default function Home() {
       <div className="stack-card card-a">
         {/* Your photo goes here: e.g. images/denim-jacket.jpg */}
         <img className="stack-img" src="/images/denim-jacket.jpg" alt="Denim jacket" />
-        <div className="swatch-label"><span>Denim jacket</span><span className="price-pill">8,000 RWF</span></div>
+        <div className="swatch-label"><span>Denim jacket</span></div>
       </div>
       <div className="stack-card card-b">
         {/* Your photo goes here: e.g. images/kids-shoes.jpg */}
         <img className="stack-img" src="/images/kids-shoes.jpg" alt="Kids shoes" />
-        <div className="swatch-label"><span>Kids shoes</span><span className="give-pill">Donated</span></div>
+        <div className="swatch-label"><span>Kids shoes</span></div>
       </div>
       <div className="stack-card card-c">
         {/* Your photo goes here: e.g. images/wooden-stool.jpg */}
         <img className="stack-img" src="/images/wooden-stool.jpg" alt="Wooden stool" />
-        <div className="swatch-label"><span>Wooden stool</span><span className="price-pill">5,000 RWF</span></div>
+        <div className="swatch-label"><span>Wooden stool</span></div>
       </div>
     </div>
   </div>
@@ -126,117 +127,31 @@ export default function Home() {
     </div>
 
     <div className="listings">
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#C9762E,#8C4A1F)'}}>
-          {/* Your photo goes here: e.g. images/ankara-print-blouse.jpg */}
-          <img className="item-img" src="/images/ankara-print-blouse.jpg" alt="Ankara print blouse" />
-          <span className="item-badge badge-sale">For sale</span>
-          <span className="item-tag">Ankara print blouse</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Ankara print blouse</div>
-          <div className="meta">Size M · Like new</div>
-          <div className="row"><span className="price">6,500 RWF</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#3C7466,#1F4238)'}}>
-          {/* Your photo goes here: e.g. images/children-s-rain-boots.jpg */}
-          <img className="item-img" src="/images/children-s-rain-boots.jpg" alt="Children's rain boots" />
-          <span className="item-badge badge-give">Donation</span>
-          <span className="item-tag">Children's rain boots</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Children's rain boots</div>
-          <div className="meta">Size 28 · Good condition</div>
-          <div className="row"><span className="price give">Given to Imbuto Foundation</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#2E4470,#182A4A)'}}>
-          {/* Your photo goes here: e.g. images/leather-sandals.jpg */}
-          <img className="item-img" src="/images/leather-sandals.jpg" alt="Leather sandals" />
-          <span className="item-badge badge-sale">For sale</span>
-          <span className="item-tag">Leather sandals</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Leather sandals</div>
-          <div className="meta">Size 41 · Worn twice</div>
-          <div className="row"><span className="price">4,200 RWF</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#B23A2E,#7A2721)'}}>
-          {/* Your photo goes here: e.g. images/wooden-dining-chair.jpg */}
-          <img className="item-img" src="/images/wooden-dining-chair.jpg" alt="Wooden dining chair" />
-          <span className="item-badge badge-sale">For sale</span>
-          <span className="item-tag">Wooden dining chair</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Wooden dining chair</div>
-          <div className="meta">Solid wood · Minor scuffs</div>
-          <div className="row"><span className="price">9,000 RWF</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#D9A441,#A9791F)'}}>
-          {/* Your photo goes here: e.g. images/wool-blankets-x3.jpg */}
-          <img className="item-img" src="/images/wool-blankets-x3.jpg" alt="Wool blankets (x3)" />
-          <span className="item-badge badge-give">Donation</span>
-          <span className="item-tag">Wool blankets (x3)</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Wool blankets (x3)</div>
-          <div className="meta">Warm · Washed</div>
-          <div className="row"><span className="price give">Given to Caritas Rwanda</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#5B4A8C,#332552)'}}>
-          {/* Your photo goes here: e.g. images/beaded-necklace-set.jpg */}
-          <img className="item-img" src="/images/beaded-necklace-set.jpg" alt="Beaded necklace set" />
-          <span className="item-badge badge-sale">For sale</span>
-          <span className="item-tag">Beaded necklace set</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Beaded necklace set</div>
-          <div className="meta">Handmade · New</div>
-          <div className="row"><span className="price">3,000 RWF</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#4A7C4E,#2A4A2C)'}}>
-          {/* Your photo goes here: e.g. images/men-s-linen-shirt.jpg */}
-          <img className="item-img" src="/images/men-s-linen-shirt.jpg" alt="Men's linen shirt" />
-          <span className="item-badge badge-sale">For sale</span>
-          <span className="item-tag">Men's linen shirt</span>
-        </div>
-        <div className="item-info">
-          <div className="title">Men's linen shirt</div>
-          <div className="meta">Size L · Like new</div>
-          <div className="row"><span className="price">5,500 RWF</span><span className="heart">♡</span></div>
-        </div>
-      </div>
-
-      <div className="item-card">
-        <div className="item-photo" style={{background: 'linear-gradient(150deg,#8C5E2E,#5C3D1D)'}}>
-          {/* Your photo goes here: e.g. images/school-bag.jpg */}
-          <img className="item-img" src="/images/school-bag.jpg" alt="School bag" />
-          <span className="item-badge badge-give">Donation</span>
-          <span className="item-tag">School bag</span>
-        </div>
-        <div className="item-info">
-          <div className="title">School bag</div>
-          <div className="meta">Sturdy · Small wear</div>
-          <div className="row"><span className="price give">Given to Rwanda Women's Network</span><span className="heart">♡</span></div>
-        </div>
-      </div>
+      {mockListings.map((item) => (
+        <Link key={item.id} href={`/listings/${item.id}`} className="item-card">
+          <div className="item-photo" style={{background: item.images[0].gradient}}>
+            <img className="item-img" src={item.images[0].url} alt={item.title} />
+            <span className={`item-badge ${item.disposalType === 'sale' ? 'badge-sale' : 'badge-give'}`}>
+              {item.disposalType === 'sale' ? 'For sale' : 'Donation'}
+            </span>
+            <span className="item-tag">{item.title}</span>
+          </div>
+          <div className="item-info">
+            <div className="title">{item.title}</div>
+            <div className="meta">
+              {item.size ? `Size ${item.size} · ` : ''}{conditionLabels[item.condition]}
+            </div>
+            <div className="row">
+              {item.disposalType === 'sale' ? (
+                <span className="price">{item.price?.toLocaleString()} RWF</span>
+              ) : (
+                <span className="price give">Given to {item.charityPartner}</span>
+              )}
+              <span className="heart">♡</span>
+            </div>
+          </div>
+        </Link>
+      ))}
     </div>
   </div>
 </section>
